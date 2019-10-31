@@ -1,4 +1,4 @@
-## Repository wiki
+## Snake
 
 Down here are some links for the repository documentation:
 
