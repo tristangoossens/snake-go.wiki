@@ -1,0 +1,1 @@
+This is my first big project in Go, so i would really appreciate if you would drop a star on this repository
